@@ -1,3 +1,0 @@
-**MineItGrEightMod Wiki**
-Pages:
-* 
