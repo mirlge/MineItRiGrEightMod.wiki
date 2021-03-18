@@ -1,3 +1,3 @@
 **MineItGrEightMod Wiki**
 Pages: See "Pages" ^
-___________________|
+____________|
