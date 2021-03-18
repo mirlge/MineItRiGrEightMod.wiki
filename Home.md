@@ -1,2 +1,2 @@
 # MineItGrEightMod Wiki
-Welcome to the MineItGrEightMod wiki!>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Pages -->
+Welcome to the MineItGrEightMod wiki!>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Pages -->
