@@ -1,2 +1,2 @@
 # MineItGrEightMod Wiki
-->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Pages -->
+Pages: See "Pages" in the sidebar
