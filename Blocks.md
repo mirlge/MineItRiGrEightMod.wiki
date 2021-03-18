@@ -1,4 +1,3 @@
-# Blocks
 ## Colorblock
 * Block with blue, yellow and green on the sides of it
 
