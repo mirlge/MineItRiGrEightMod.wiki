@@ -1,2 +1,3 @@
 **MineItGrEightMod Wiki**
-Pages: See "Pages" (^)
+Pages:
+* 
